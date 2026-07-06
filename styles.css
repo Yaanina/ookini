@@ -45,7 +45,7 @@ h1 {
 header {
             position: fixed;
             width: 100%;
-            background-color: rgba(245, 248, 252, 0.95);
+            background-color: rgba(252, 249, 245, 0.95);
             backdrop-filter: blur(5px);
             border-bottom: 1px solid var(--accent-light);
             z-index: 1000;
